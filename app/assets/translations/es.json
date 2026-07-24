@@ -234,6 +234,31 @@
     "content": "Última actualización: 15 de julio 2025\n\n1. Responsable del Tratamiento\nNombre Legal: Reco - Profesionales de Confianza\nDirección Fiscal: Residenciales San Jose, San José Pinula, Guatemala.\nEmail: privacy@recolatam.com\n\n2. Datos que Recopilamos\n a) Datos proporcionados por usted:\n- Registro: Nombre completo, email, teléfono, foto de perfil.\n- Profesionales: Experiencia, habilidades, licencias (opcional), precios.\n- Contenido: Fotos de proyectos, reseñas, mensajes.\n b) Datos recopilados automáticamente:\n- Ubicación GPS: Solo cuando la app está en uso (puede desactivarse)\n- Dispositivo: Modelo, SO, dirección IP.\n- Uso: Tiempo en pantalla, búsquedas, clics.\n c) Datos de terceros:\n- Si inicia sesión con Facebook/Google: Nombre y email.\n\n3. Finalidades del Tratamiento\nUsamos sus datos para:\n✅ Conectar usuarios con profesionales\n✅ Personalizar recomendaciones (usando ubicación)\n✅ Verificar identidades (foto de perfil)\n✅ Mejorar nuestra plataforma (análisis de uso)\n📢 Enviar ofertas relevantes (puede optar por no recibirlas)\n\n4. Bases Legales (Ley 57-2008)\n- Contrato ejecución: Para prestar el servicio\n- Consentimiento explícito: Para ubicación y marketing\n- Interés legítimo: Análisis de datos anonimizados\n\n5. Compartir Datos\nSus datos podrán ser compartidos con:\n- Profesionales: Solo al contratar un servicio (verán su nombre y ubicación aproximada)\n- Proveedores técnicos: Hosting en AWS/Google Cloud (con contratos GDPR)\n- Autoridades: Por requerimiento legal en Guatemala\n\n6. Seguridad de Datos\nImplementamos:\n- Encriptación SSL/TLS en comunicaciones\n- Accesos restringidos con autenticación de dos factores\n- Copias de seguridad diarias\n\n7. Derechos ARCO\nUsted puede:\n- Acceder a sus datos almacenados\n- Rectificar información incorrecta\n- Cancelar su cuenta y eliminar datos\n- Oponerse a tratamientos con fines comerciales\nPara ejercerlos: Enviar solicitud a privacy@reco.com (respondemos en 10 días hábiles)\n\n8. Retención de Datos\n- Cuentas activas: Hasta que solicite eliminación\n- Cuentas inactivas: 2 años (luego anonimizamos)\n- Datos de transacciones: 5 años (por obligaciones fiscales)\n\n9. Menores de Edad\n⚠️ Prohibido el registro a menores de 18 años. Si detectamos una cuenta de menor, será eliminada inmediatamente.\n\n10. Cambios en esta Política\nNotificaremos cambios vía:\n- Email a usuarios registrados\n- Banner destacado en la app durante 7 días\n\n11. Contacto\nPara dudas sobre privacidad:\nprivacy@recolatam.com\nOficina: Residenciales San Jose, San José Pinula, Guatemala.",
     "intro": "Bienvenido a nuestra Política de Privacidad"
   },
+  "recommend": {
+    "title": "Recomendar un Profesional",
+    "fields": {
+      "name": "Nombre completo",
+      "contact": "Información de contacto",
+      "serviceDescription": "¿Qué servicios ofrece?"
+    },
+    "placeholders": {
+      "name": "ej. Juan Perez",
+      "serviceDescription": "ej. Plomero con 10 años de experiencia"
+    },
+    "submit": "Enviar recomendación",
+    "homeCard": {
+      "text": "¿Conoces a un gran profesional? Recomiéndalo"
+    },
+    "success": {
+      "title": "Recomendación enviada",
+      "message": "¡Gracias! Nos pondremos en contacto con este profesional."
+    },
+    "errors": {
+      "nameRequired": "El nombre es obligatorio",
+      "contactRequired": "Por favor proporciona un correo o número de teléfono",
+      "general": "Algo salió mal. Por favor intenta de nuevo."
+    }
+  },
   "rateScreen": {
     "feedbackPlaceholder": "Deja un comentario sobre el profesional",
     "leaveFeedback": "Deja tu comentario aquí",

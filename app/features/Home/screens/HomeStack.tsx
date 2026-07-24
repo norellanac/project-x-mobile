@@ -8,6 +8,7 @@ import TaskDetailsScreen from '../../Services/screens/TaskDetailsScreen';
 import { ProductService } from '@/app/types/api/modelTypes';
 import { SearchResults } from '@/app/features/Search/screens/SearchResults';
 import CategoryServices from '../../Services/screens/CategoryServices';
+import { RecommendScreen } from './RecommendScreen';
 
 export type HomeStackParams = {
   LandingHome: undefined;
@@ -21,6 +22,7 @@ export type HomeStackParams = {
     dateTime: string;
     imageUrl?: string;
   };
+  RecommendProfessional: undefined;
 };
 
 const HomeStack = createNativeStackNavigator<HomeStackParams>();
@@ -38,6 +40,10 @@ export const HomeNavigation = () => {
       <HomeStack.Screen name="ServiceDetails" component={ServiceDetails} />
       <HomeStack.Screen name="TaskDetails" component={TaskDetailsScreen} />
       <HomeStack.Screen name="SearchResults" component={SearchResults} />
+      <HomeStack.Screen
+        name="RecommendProfessional"
+        component={RecommendScreen}
+      />
     </HomeStack.Navigator>
   );
 };

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ScrollView, View, StyleSheet } from 'react-native';
+import { ScrollView, TouchableOpacity, View, StyleSheet } from 'react-native';
 import { Text } from '@/app/components/atoms';
 import { Button } from '@/app/components/atoms/Button';
 import { Screen } from '../../../components/templates';
@@ -22,7 +22,7 @@ import { useBranding } from '@/app/hooks/useBranding';
 import { BASE_URL } from '@/app/utils/Environment';
 import CategoryList from '../components/molecules/CategoryList';
 
-type Props = NativeStackScreenProps<HomeStackParams, 'Home'>;
+type Props = NativeStackScreenProps<HomeStackParams, 'LandingHome'>;
 
 export const LandingHome = ({ navigation }: Props) => {
   const { t } = useTranslation();
@@ -173,6 +173,33 @@ export const LandingHome = ({ navigation }: Props) => {
             ))}
           </ScrollView>
         </View>
+
+        {config?.features?.recommendationsEnabled && (
+          <TouchableOpacity
+            style={[
+              styles.recommendCard,
+              { backgroundColor: config?.colorsLight?.primaryContainer ?? '#EADDFF' },
+            ]}
+            onPress={() => navigation.navigate('RecommendProfessional')}
+            activeOpacity={0.8}
+          >
+            <View style={styles.recommendCardContent}>
+              <Text
+                variant="body"
+                size="medium"
+                style={{ fontWeight: '600', flex: 1 }}
+              >
+                {t(
+                  'recommend.homeCard.text',
+                  'Know a great professional? Recommend them',
+                )}
+              </Text>
+              <Text variant="body" size="large" style={styles.recommendArrow}>
+                {'→'}
+              </Text>
+            </View>
+          </TouchableOpacity>
+        )}
       </ScrollView>
     </Screen>
   );
@@ -189,5 +216,20 @@ const styles = StyleSheet.create({
     marginTop: 20,
     fontSize: 16,
     color: 'red',
+  },
+  recommendCard: {
+    marginTop: 20,
+    marginBottom: 8,
+    borderRadius: 12,
+    paddingVertical: 16,
+    paddingHorizontal: 16,
+  },
+  recommendCardContent: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  recommendArrow: {
+    marginLeft: 8,
+    fontWeight: '700',
   },
 });
